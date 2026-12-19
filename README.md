@@ -16,7 +16,7 @@ O Projeto BI foi pensado para apoiar a gestão de pessoas e o acompanhamento de 
 
 A primeira integração usa o ERP Domínio. O fluxo usa Python e SQL para extrair e transformar os dados, PostgreSQL para armazenar e modelar e Power BI para análise. O Power BI consome o modelo dimensional, não as tabelas originais do ERP.
 
-![Arquitetura de dados do Projeto BI: visão lógica pública](${imagePath})
+![Arquitetura de dados do Projeto BI: visão lógica pública](Arquitetura_Dados_Visao_Publica.png)
 
 | Camada | Responsabilidade |
 | --- | --- |
