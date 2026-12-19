@@ -26,6 +26,16 @@ A primeira integração usa o ERP Domínio. O fluxo usa Python e SQL para extrai
 
 **Por que separar?** Se uma regra do ERP mudar, o ajuste fica no adaptador daquela origem. A meta para um segundo ERP é alimentar o mesmo modelo sem reescrever as medidas do Power BI, desde que a nova origem forneça os dados necessários. A integração com um segundo ERP ainda precisa ser validada.
 
+## Primeira integração: ERP Domínio
+
+O Domínio é a primeira fonte de folha integrada ao Projeto BI. A extração usa **Python via ODBC**, e os dados passam por três etapas no **PostgreSQL**:
+
+1. **Dados brutos:** os registros extraídos ficam preservados para rastreabilidade, conferência e reprocessamento.
+2. **Adaptação ao modelo comum:** a integração traduz os códigos, formatos e particularidades do Domínio. As regras específicas do fornecedor ficam nesta camada.
+3. **Modelo dimensional canônico:** fatos de folha e dimensões, como organização e competência, são disponibilizados em uma estrutura comum, consumida pelo Power BI.
+
+A decisão central é fazer **o Domínio se adaptar ao modelo do produto, e não o contrário**. A proposta para um segundo ERP é escrever um novo adaptador e manter o modelo analítico e as medidas existentes, desde que a nova origem disponibilize os dados necessários. Essa segunda integração ainda não foi validada.
+
 ## Exemplo de conferência da folha
 
 Cenário ilustrativo de décimo terceiro, com empresas, competências e valores inteiramente fictícios. A diferença é calculada como **total no painel − total na origem**.
