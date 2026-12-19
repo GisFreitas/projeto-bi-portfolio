@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520" role="img" aria-labelledby="title desc"><title id="title">Arquitetura de dados do Projeto BI</title><desc id="desc">O ERP alimenta três camadas no PostgreSQL: dados brutos, integração por origem e modelo dimensional canônico. O Power BI consome o modelo canônico.</desc><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#617992"/></marker></defs><rect width="1440" height="520" rx="26" fill="#f2f6fb"/><g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="48" fill="#12698d" font-size="15" font-weight="700">PROJETO BI  /  RH E DEPARTAMENTO PESSOAL</text>
+<text x="32" y="96" fill="#122b46" font-size="37" font-weight="700">Arquitetura de dados em três camadas</text>
+<text x="32" y="131" fill="#243851" font-size="21" font-weight="400">Da folha de pagamento ao painel, sem amarrar o modelo analítico ao ERP.</text>
+<rect x="237" y="162" width="955" height="252" rx="16" fill="#e5edf7" stroke="#bccde0" stroke-width="1.5"/>
+<text x="259" y="195" fill="#3a5c78" font-size="16" font-weight="700">POSTGRESQL  /  PLATAFORMA DE DADOS</text>
+<rect x="30" y="220" width="183" height="161" rx="16" fill="#ffffff" stroke="#c4d3e2" stroke-width="1.5"/>
+<text x="47" y="254" fill="#486681" font-size="14" font-weight="700">ORIGEM</text><text x="47" y="293" fill="#122b46" font-size="25" font-weight="700">ERP de folha</text><text x="47" y="326" fill="#243851" font-size="17" font-weight="400">Domínio: primeira</text><text x="47" y="350" fill="#243851" font-size="17" font-weight="400">integração</text>
+<path d="M 213 301 H 253" fill="none" stroke="#617992" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="257" y="220" width="286" height="161" rx="16" fill="#ffffff" stroke="#9fbfdb" stroke-width="1.5"/>
+<text x="276" y="254" fill="#12698d" font-size="14" font-weight="700">01  /  RAW</text><text x="276" y="293" fill="#122b46" font-size="25" font-weight="700">Dados brutos</text><text x="276" y="326" fill="#243851" font-size="17" font-weight="400">Preserva o registro original</text><text x="276" y="350" fill="#243851" font-size="17" font-weight="400">para rastrear e conferir cargas.</text>
+<path d="M 543 301 H 567" fill="none" stroke="#617992" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="573" y="220" width="286" height="161" rx="16" fill="#ffffff" stroke="#a5cec9" stroke-width="1.5"/>
+<text x="591" y="254" fill="#1c736c" font-size="14" font-weight="700">02  /  ADAPTADOR POR ERP</text><text x="591" y="293" fill="#122b46" font-size="23" font-weight="700">Integração por origem</text><text x="591" y="326" fill="#243851" font-size="17" font-weight="400">Traduz códigos, formatos</text><text x="591" y="350" fill="#243851" font-size="17" font-weight="400">e regras do fornecedor.</text>
+<path d="M 859 301 H 883" fill="none" stroke="#617992" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="889" y="220" width="283" height="161" rx="16" fill="#ffffff" stroke="#b2bde3" stroke-width="1.5"/>
+<text x="907" y="254" fill="#51428c" font-size="14" font-weight="700">03  /  DATA WAREHOUSE</text><text x="907" y="293" fill="#122b46" font-size="23" font-weight="700">Canônico dimensional</text><text x="907" y="326" fill="#243851" font-size="17" font-weight="400">Fatos de folha e dimensões</text><text x="907" y="350" fill="#243851" font-size="17" font-weight="400">independentes do ERP.</text>
+<path d="M 1173 301 H 1213" fill="none" stroke="#617992" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1217" y="220" width="193" height="161" rx="16" fill="#102a44" stroke="#102a44" stroke-width="1.5"/>
+<text x="1234" y="254" fill="#9fe0ff" font-size="14" font-weight="700">CONSUMO</text><text x="1234" y="293" fill="#ffffff" font-size="26" font-weight="700">Power BI</text><text x="1234" y="326" fill="#d4e6f8" font-size="17" font-weight="400">Modelo semântico</text><text x="1234" y="350" fill="#d4e6f8" font-size="17" font-weight="400">e relatórios</text>
+<rect x="30" y="438" width="1380" height="56" rx="16" fill="#d9ebf6" stroke="#b9d7e8" stroke-width="1.5"/>
+<text x="48" y="473" fill="#163d57" font-size="18" font-weight="700">Novo ERP: o adaptador muda; o modelo canônico e os indicadores podem ser reaproveitados.</text>
+</g></svg>
