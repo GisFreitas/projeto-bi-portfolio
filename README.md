@@ -16,13 +16,7 @@ O Projeto BI foi pensado para apoiar a gestão de pessoas e o acompanhamento de 
 
 A primeira integração usa o ERP Domínio. O fluxo usa Python e SQL para extrair e transformar os dados, PostgreSQL para armazenar e modelar e Power BI para análise. O Power BI consome o modelo dimensional, não as tabelas originais do ERP.
 
-```mermaid
-flowchart LR
-    E["ERP de folha"] --> R["1. Dados brutos"]
-    R --> I["2. Integração por origem"]
-    I --> D["3. Data warehouse dimensional"]
-    D --> P["Modelo semântico e relatórios<br/>Power BI"]
-```
+![Arquitetura do Projeto BI: ERP de folha, três camadas no PostgreSQL e consumo no Power BI](Arquitetura-Projeto-BI.svg)
 
 | Camada | Responsabilidade |
 | --- | --- |
