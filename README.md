@@ -2,6 +2,10 @@
 
 Projeto de Business Intelligence para RH e Departamento Pessoal, em desenvolvimento. O foco é transformar dados de folha de pagamento em indicadores que possam ser conferidos por competência, empresa e filial, sem amarrar o painel a um único ERP.
 
+## Escopo gerencial e trabalhista
+
+O Projeto BI foi pensado para apoiar a gestão de pessoas e o acompanhamento de obrigações trabalhistas. A proposta é sinalizar possíveis pendências e distinguir falta de dados de indícios de irregularidade, sem substituir a conferência do Departamento Pessoal. O acompanhamento de obrigações é uma frente em desenvolvimento; a demonstração não comprova conformidade legal nem cobertura de todas as obrigações.
+
 ## Arquitetura de dados
 
 A primeira integração usa o ERP Domínio. O fluxo usa Python e SQL para extrair e transformar os dados, PostgreSQL para armazenar e modelar e Power BI para análise. O Power BI consome o modelo dimensional, não as tabelas originais do ERP.
