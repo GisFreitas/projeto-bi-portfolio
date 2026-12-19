@@ -2,6 +2,12 @@
 
 Projeto de Business Intelligence para RH e Departamento Pessoal, em desenvolvimento. O foco é transformar dados de folha de pagamento em indicadores que possam ser conferidos por competência, empresa e filial, sem amarrar o painel a um único ERP.
 
+## Visão Geral · demonstração
+
+![Visão Geral de RH e Departamento Pessoal com indicadores, gráficos e alertas fictícios](Visao-Geral-RH-DP-Demo.png)
+
+*Recriação visual com dados inteiramente fictícios. Nenhum nome de empresa, dado de folha ou identificador real é exibido.*
+
 ## Escopo gerencial e trabalhista
 
 O Projeto BI foi pensado para apoiar a gestão de pessoas e o acompanhamento de obrigações trabalhistas. A proposta é sinalizar possíveis pendências e distinguir falta de dados de indícios de irregularidade, sem substituir a conferência do Departamento Pessoal. O acompanhamento de obrigações é uma frente em desenvolvimento; a demonstração não comprova conformidade legal nem cobertura de todas as obrigações.
